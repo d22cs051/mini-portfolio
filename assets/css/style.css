@@ -338,6 +338,9 @@ main {
   overflow: hidden;
 }
 
+/* image corners always match the container's radius at every breakpoint */
+.avatar-box img { border-radius: inherit; }
+
 .info-content .name {
   color: var(--white-2);
   font-size: var(--fs-3);
@@ -2280,3 +2283,9 @@ textarea.form-input::-webkit-resizer { display: none; }
   .timeline-text { max-width: 700px; }
 
 }
+
+/**
+ * avatar fills its container edge-to-edge so the photo's corners
+ * match the container radius exactly at every breakpoint (no frame gaps)
+ */
+.avatar-box { padding: 0; }

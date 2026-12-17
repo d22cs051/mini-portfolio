@@ -5,12 +5,69 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Personal Portfolio</title>
+  <title>Bikash Dutta | Research Scholar, IIT Jodhpur</title>
 
   <!--
-    - favicon
+    - seo / social meta
   -->
-  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+  <meta name="description" content="Bikash Dutta is an MTech-Ph.D. scholar at IIT Jodhpur working on large audio language models, speech AI for Indian languages, and audio deepfake detection. Explore publications, research interests, and CV.">
+  <meta name="author" content="Bikash Dutta">
+  <meta name="keywords" content="Bikash Dutta, IIT Jodhpur, large audio language models, speech AI, speech anti-spoofing, audio deepfake detection, ASR, TTS, machine learning, deep learning">
+  <link rel="canonical" href="https://duttabikash1910.netlify.app/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bikash Dutta | Research Scholar, IIT Jodhpur">
+  <meta property="og:description" content="MTech-Ph.D. scholar at IIT Jodhpur working on large audio language models, speech AI for Indian languages, and audio deepfake detection.">
+  <meta property="og:url" content="https://duttabikash1910.netlify.app/">
+  <meta property="og:image" content="https://duttabikash1910.netlify.app/assets/images/my-avatar.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Bikash Dutta | Research Scholar, IIT Jodhpur">
+  <meta name="twitter:description" content="MTech-Ph.D. scholar at IIT Jodhpur working on large audio language models, speech AI, and audio deepfake detection.">
+  <meta name="twitter:image" content="https://duttabikash1910.netlify.app/assets/images/my-avatar.png">
+
+  <!--
+    - structured data (JSON-LD, Person schema)
+  -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Bikash Dutta",
+    "jobTitle": "MTech-Ph.D. Research Scholar",
+    "description": "Research scholar at IIT Jodhpur working on large audio language models, speech AI for Indian languages, and audio deepfake detection.",
+    "url": "https://duttabikash1910.netlify.app/",
+    "image": "https://duttabikash1910.netlify.app/assets/images/my-avatar.png",
+    "email": "d22cs051@iitj.ac.in",
+    "sameAs": [
+      "https://scholar.google.com/citations?user=nrWeynMAAAAJ&hl=en",
+      "https://github.com/d22cs051",
+      "https://www.linkedin.com/in/dutta-bikash1910/",
+      "https://www.facebook.com/dutta.bikash1910/",
+      "https://www.instagram.com/tron_corp/"
+    ],
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Indian Institute of Technology Jodhpur",
+      "url": "https://www.iitj.ac.in/"
+    },
+    "knowsAbout": [
+      "Large Audio Language Models",
+      "Speech Anti-Spoofing",
+      "Audio Deepfake Detection",
+      "Multilingual & Low-Resource ASR/TTS",
+      "AI Safety & Cultural Alignment",
+      "Multimodal Retrieval",
+      "Health Audio AI",
+      "Cloud & ML Ops"
+    ]
+  }
+  </script>
+
+  <!--
+    - favicon (SVG primary, .ico fallback)
+  -->
+  <link rel="icon" type="image/svg+xml" href="./assets/images/logo.svg">
+  <link rel="alternate icon" href="./assets/images/logo.ico" type="image/x-icon">
 
   <!--
     - custom css link
@@ -48,13 +105,16 @@
         <div class="info-content">
           <h1 class="name" title="Bikash Dutta">Bikash Dutta</h1>
 
-          <p class="title">Research Grad</p>
+          <div class="sidebar-title-row">
+            <p class="title">Research Grad</p>
+            <span class="fellow-tag">IndiaAI Fellow</span>
+          </div>
         </div>
 
         <button class="info_more-btn" data-sidebar-btn>
           <span>Show Contacts</span>
 
-          <ion-icon name="chevron-down"></ion-icon>
+          <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
         </button>
 
       </div>
@@ -68,7 +128,7 @@
           <li class="contact-item">
 
             <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
+              <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
             </div>
 
             <div class="contact-info">
@@ -82,7 +142,7 @@
           <li class="contact-item">
 
             <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
+              <ion-icon name="phone-portrait-outline" aria-hidden="true"></ion-icon>
             </div>
 
             <div class="contact-info">
@@ -96,7 +156,7 @@
           <li class="contact-item">
 
             <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
+              <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
             </div>
 
             <div class="contact-info">
@@ -114,20 +174,20 @@
         <ul class="social-list">
 
           <li class="social-item">
-            <a href="https://www.facebook.com/dutta.bikash1910/" class="social-link">
-              <ion-icon name="logo-facebook"></ion-icon>
+            <a href="https://www.facebook.com/dutta.bikash1910/" class="social-link" aria-label="Facebook">
+              <ion-icon name="logo-facebook" aria-hidden="true"></ion-icon>
             </a>
           </li>
 
           <li class="social-item">
-            <a href="https://www.linkedin.com/in/dutta-bikash1910/" class="social-link">
-              <ion-icon name="logo-linkedin"></ion-icon>
+            <a href="https://www.linkedin.com/in/dutta-bikash1910/" class="social-link" aria-label="LinkedIn">
+              <ion-icon name="logo-linkedin" aria-hidden="true"></ion-icon>
             </a>
           </li>
 
           <li class="social-item">
-            <a href="https://www.instagram.com/tron_corp/?hl=en" class="social-link">
-              <ion-icon name="logo-instagram"></ion-icon>
+            <a href="https://www.instagram.com/tron_corp/?hl=en" class="social-link" aria-label="Instagram">
+              <ion-icon name="logo-instagram" aria-hidden="true"></ion-icon>
             </a>
           </li>
 
@@ -162,6 +222,10 @@
           <li class="navbar-item">
             <button class="navbar-link" data-nav-link>Resume</button>
           </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Publications</button>
+          </li>
         </ul>
 
       </nav>
@@ -181,12 +245,78 @@
         </header>
 
         <section class="about-text">
-          <p>
-            I'm a research grad student at IIT-Jodhpur.
-            I am working in the domain of artificial intelligence, machine learning, and deep learning.
-            My aim is to solve real-world problems with the help of artificial intelligence.
-
+          <p class="about-lead">
+            I'm an <strong>MTech-Ph.D. scholar at IIT Jodhpur</strong>, researching
+            <strong>Large Audio Language Models</strong> and trustworthy multimodal AI:
+            their evaluation and safety, speech technology for India's languages, and
+            audio deepfake detection.
           </p>
+          <p>
+            I work in the domain of artificial intelligence, machine learning, and deep learning.
+            My aim is to solve real-world problems with the help of artificial intelligence,
+            from building and evaluating Large Audio Language Models to speech anti-spoofing
+            and ASR/TTS across 22 Indian languages.
+          </p>
+        </section>
+
+        <!--
+          - hero actions (Scholar / CV)
+        -->
+
+        <div class="hero-actions">
+          <a class="hero-btn hero-btn_primary"
+             href="https://scholar.google.com/citations?user=nrWeynMAAAAJ&hl=en"
+             target="_blank" rel="noopener">
+            <ion-icon name="logo-google" aria-hidden="true"></ion-icon>
+            Google Scholar
+          </a>
+
+          <a class="hero-btn" href="./assets/resume.pdf" target="_blank" rel="noopener">
+            <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
+            Download CV
+          </a>
+        </div>
+
+        <!--
+          - research interests
+        -->
+
+        <section class="interests">
+          <h3 class="h3 interests-title">Research interests</h3>
+
+          <ul class="interest-chips">
+            <li class="interest-chip">Large Audio Language Models</li>
+            <li class="interest-chip">Multilingual &amp; Low-Resource ASR/TTS</li>
+            <li class="interest-chip">AI Safety &amp; Cultural Alignment</li>
+            <li class="interest-chip">Multimodal Retrieval</li>
+            <li class="interest-chip">Audio Deepfake</li>
+            <li class="interest-chip">Speech Anti-Spoofing</li>
+            <li class="interest-chip">Health Audio AI</li>
+            <li class="interest-chip">Cloud &amp; ML Ops</li>
+          </ul>
+        </section>
+
+        <!--
+          - news / recent updates
+        -->
+
+        <section class="news">
+          <h3 class="h3 news-title">Recent updates</h3>
+
+          <ul class="news-list">
+            <li class="news-item">
+              <time>Oct 2026</time>
+              <p>Presented <strong>Spashta Audio-Bench</strong> and <strong>Negation in Audio Generation Models</strong> at Interspeech 2026, Sydney.</p>
+            </li>
+            <li class="news-item">
+              <time>Feb 2026</time>
+              <p>Presented my work at the <strong>India AI Impact Summit 2026</strong>, New Delhi.</p>
+            </li>
+            <li class="news-item">
+              <time>Jan 2026</time>
+              <p>Presented my work at <strong>AAAI 2026</strong>.</p>
+            </li>
+          </ul>
         </section>
 
 
@@ -236,7 +366,7 @@
             </li>
             <li class="service-item">
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Deep Learning (Started Learning with PyTorch)</h4>
+                <h4 class="h4 service-item-title">Deep Learning with PyTorch</h4>
               </div>
 
           </li>
@@ -250,8 +380,8 @@
 
           <section class="testimonials-modal">
 
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
+            <button class="modal-close-btn" data-modal-close-btn aria-label="Close dialog">
+              <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
             </button>
 
             <div class="modal-img-wrapper">
@@ -282,7 +412,7 @@
 
           <div class="title-wrapper">
             <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
+              <ion-icon name="book-outline" aria-hidden="true"></ion-icon>
             </div>
 
             <h3 class="h3">Education</h3>
@@ -292,36 +422,103 @@
 
             <li class="timeline-item">
 
-              <h4 class="h4 timeline-item-title">C.S.H.P Public School</h4>
+              <h4 class="h4 timeline-item-title">Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh</h4>
 
-              <span>2015 — 2017</span>
+              <span>August 2021</span>
 
               <p class="timeline-text">
-                Completed my high school.
+                Bachelor of Technology in Computer Science Engineering (B.Tech); CGPA: 8.66
               </p>
 
             </li>
 
             <li class="timeline-item">
 
-              <h4 class="h4 timeline-item-title">Dr. A.P.J. Abdul Kalam Technical University </h4>
+              <h4 class="h4 timeline-item-title">Indian Institute of Technology Jodhpur, Rajasthan</h4>
 
-              <span>2017 — 2021</span>
+              <span>July 2022 to Present</span>
 
               <p class="timeline-text">
-                Got my bacholors degree in Computer Science and Engineering.
+                MTech-Ph.D. Scholar; CGPA: 8.60
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="trophy-outline" aria-hidden="true"></ion-icon>
+            </div>
+
+            <h3 class="h3">Achievements</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Grant from AAAI 2026</h4>
+
+              <span>January 2026</span>
+
+              <p class="timeline-text">
+                Received a grant from the Association for the Advancement of Artificial Intelligence (AAAI).
               </p>
 
             </li>
 
             <li class="timeline-item">
 
-              <h4 class="h4 timeline-item-title">Indian Institute Of Technology–Jodhpur (IIT–Jodhpur)</h4>
+              <h4 class="h4 timeline-item-title">All India Rank 4th: Flipkart GRiD 5.0 Challenge</h4>
 
-              <span>2022 — Present</span>
+              <span>Hackathon</span>
 
               <p class="timeline-text">
-                Joined for Higher Education, MTech in AI.
+                Flipkart's flagship engineering campus challenge: applied technical knowledge
+                and skills to compete through key engineering challenges.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">First Rank: State Level Hackathon</h4>
+
+              <span>Greater Noida Development Authority</span>
+
+              <p class="timeline-text">
+                Organised by government bodies for ingenious solutions to real-world problems
+                towards intelligent and sustainable development.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">First Rank: Coding &amp; Technical Quiz</h4>
+
+              <span>Inter-college Fest</span>
+
+              <p class="timeline-text">
+                Annual coding competition held by the institute, inviting representatives
+                from other institutes.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">First Rank: Blind Coding</h4>
+
+              <span>Inter-college Fest</span>
+
+              <p class="timeline-text">
+                Coding competition held with no-display support.
               </p>
 
             </li>
@@ -352,7 +549,7 @@
             <li class="skills-item">
 
               <div class="title-wrapper">
-                <h5 class="h5">C/C++</h5>
+                <h5 class="h5">C / C++</h5>
                 <data value="60">60%</data>
               </div>
 
@@ -365,7 +562,7 @@
             <li class="skills-item">
 
               <div class="title-wrapper">
-                <h5 class="h5">Backend Development</h5>
+                <h5 class="h5">Databases: MySQL, PostgreSQL, MongoDB</h5>
                 <data value="70">70%</data>
               </div>
 
@@ -378,7 +575,7 @@
             <li class="skills-item">
 
               <div class="title-wrapper">
-                <h5 class="h5">Cloud Administration</h5>
+                <h5 class="h5">Cloud: GCP, AWS</h5>
                 <data value="60">60%</data>
               </div>
 
@@ -392,29 +589,194 @@
 
               <div class="title-wrapper">
                 <h5 class="h5">Machine Learning</h5>
-                <data value="60">60%</data>
+                <data value="70">70%</data>
               </div>
 
               <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 60%;"></div>
+                <div class="skill-progress-fill" style="width: 70%;"></div>
               </div>
 
             </li>
             <li class="skills-item">
 
               <div class="title-wrapper">
-                <h5 class="h5">Deep Learning</h5>
-                <data value="20">20%</data>
+                <h5 class="h5">Deep Learning with PyTorch</h5>
+                <data value="70">70%</data>
               </div>
 
               <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 20%;"></div>
+                <div class="skill-progress-fill" style="width: 70%;"></div>
               </div>
 
             </li>
           </ul>
 
         </section>
+
+      </article>
+
+
+      <!--
+        - #PUBLICATIONS
+      -->
+
+      <article class="publications" data-page="publications">
+
+        <header>
+          <h2 class="h2 article-title">Publications</h2>
+        </header>
+
+        <ul class="publication-list">
+
+          <li class="publication-item">
+            <div class="pub-meta">
+            <span class="pub-badge">Under submission</span>
+          </div>
+            <p class="publication-authors"><strong>Bikash Dutta</strong>, Rishabh Ranjan, Mayank Vatsa, Richa Singh</p>
+            <h3 class="publication-title">&ldquo;OmniRouter: Routing, Not Scale A Multimodal Retrieval Encoder&rdquo;</h3>
+            <p class="publication-venue">The Fifteenth International Conference on Learning Representations (<span class="pub-acronym">ICLR</span>), 2027</p>
+          </li>
+
+          <li class="publication-item">
+            <div class="pub-meta">
+            <span class="pub-badge">Under submission</span>
+          </div>
+            <p class="publication-authors">Sirin Changulani, Nisarg Upadhyay, <strong>Bikash Dutta</strong>, Richa Singh, Mayank Vatsa</p>
+            <h3 class="publication-title">&ldquo;Typed Hypergraph Attention with Mamba for Audio Deepfake Detection&rdquo;</h3>
+            <p class="publication-venue">IEEE International Conference on Acoustics, Speech, and Signal Processing (<span class="pub-acronym">ICASSP</span>), 2027</p>
+          </li>
+
+          <li class="publication-item">
+            <div class="pub-meta">
+            <span class="pub-badge">Under submission</span>
+          </div>
+            <p class="publication-authors">Yasmeena Akhter, <strong>Bikash Dutta</strong>, Richa Singh, Mayank Vatsa</p>
+            <h3 class="publication-title">&ldquo;SSCAF-TBNet: Self-Supervised Cross-Modal Attention for TB Detection from Coughs&rdquo;</h3>
+            <p class="publication-venue">IEEE International Conference on Acoustics, Speech, and Signal Processing (<span class="pub-acronym">ICASSP</span>), 2027</p>
+          </li>
+
+          <li class="publication-item">
+            <div class="pub-meta">
+            <span class="pub-badge">Under submission</span>
+          </div>
+            <p class="publication-authors"><strong>Bikash Dutta</strong>, Abhinav Kumar, Siddarth Modugu, Siddhant Gahankari, Nishant Nishant, Mayank Vatsa, Richa Singh</p>
+            <h3 class="publication-title">&ldquo;PM-HINDI: Localized synthetic and cross-speaker word replacements in Hindi speech with three-class frame labels&rdquo;</h3>
+            <p class="publication-venue">IEEE International Conference on Acoustics, Speech, and Signal Processing (<span class="pub-acronym">ICASSP</span>), 2027</p>
+          </li>
+
+          <li class="publication-item">
+            <div class="pub-meta">
+            <span class="pub-badge">Under submission</span>
+          </div>
+            <p class="publication-authors"><strong>Bikash Dutta</strong>, Rishabh Ranjan, Mayank Vatsa, Richa Singh</p>
+            <h3 class="publication-title">&ldquo;Reading, Not Listening: Text-First Arbitration in Large Audio Language Models&rdquo;</h3>
+            <p class="publication-venue">Association for the Advancement of Artificial Intelligence (<span class="pub-acronym">AAAI</span>), 2027</p>
+          </li>
+
+          <li class="publication-item">
+            <div class="pub-meta">
+            <span class="pub-badge pub-badge-venue">Interspeech</span>
+            <a class="pub-proceedings" href="https://www.isca-archive.org/interspeech_2026/dutta26_interspeech.html" target="_blank" rel="noopener">Proceedings &nearr;</a>
+          </div>
+            <p class="publication-authors"><strong>Bikash Dutta</strong>, Siddhant Gahankari, Abhinav Kumar, Siddarth Modugu, Shalini Kapoor, Mayank Vatsa, Richa Singh</p>
+            <h3 class="publication-title">&ldquo;Spashta Audio-Bench: Unified ASR and TTS Evaluation Framework across Indian Languages&rdquo;</h3>
+            <p class="publication-venue">27th Edition of the Interspeech Conference (<span class="pub-acronym">Interspeech</span>), 2026</p>
+          </li>
+
+          <li class="publication-item">
+            <div class="pub-meta">
+            <span class="pub-badge pub-badge-venue">Interspeech</span>
+            <span class="pub-badge pub-badge-oral">Oral</span>
+            <a class="pub-proceedings" href="https://www.isca-archive.org/interspeech_2026/arora26_interspeech.html" target="_blank" rel="noopener">Proceedings &nearr;</a>
+          </div>
+            <p class="publication-authors">Arjun Arora*, Anshul Jain, Gubbala Mohith Nukesh, <strong>Bikash Dutta*</strong>, Richa Singh, Mayank Vatsa</p>
+            <h3 class="publication-title">&ldquo;Negation in Audio Generation Models&rdquo;</h3>
+            <p class="publication-venue">27th Edition of the Interspeech Conference (<span class="pub-acronym">Interspeech</span>), 2026</p>
+          </li>
+
+          <li class="publication-item">
+            <div class="pub-meta">
+            <span class="pub-badge pub-badge-venue">IJCB</span>
+            <a class="pub-proceedings" href="https://ijcb2026.ieee-biometrics.org/accepted-papers/" target="_blank" rel="noopener">Proceedings &nearr;</a>
+          </div>
+            <p class="publication-authors">Chiranjeev Chiranjeev, Muskan Dosi, <strong>Bikash Dutta</strong>, Mayank Vatsa, Richa Singh</p>
+            <h3 class="publication-title">&ldquo;When Sketches Are Not Enough: MLLM-Guided Semantic Enrichment for Sketch-to-Face Recognition&rdquo;</h3>
+            <p class="publication-venue">IEEE International Joint Conference on Biometrics (<span class="pub-acronym">IJCB</span>), 2026</p>
+          </li>
+
+          <li class="publication-item">
+            <div class="pub-meta">
+            <span class="pub-badge pub-badge-venue">AAAI</span>
+            <a class="pub-proceedings" href="https://doi.org/10.1609/aaai.v40i44.41068" target="_blank" rel="noopener">Proceedings &nearr;</a>
+          </div>
+            <p class="publication-authors"><strong>Bikash Dutta</strong>, Rishabh Ranjan, Mayank Vatsa, Richa Singh</p>
+            <h3 class="publication-title">&ldquo;ACID Test: A Benchmark for Cultural Safety and Alignment in LALMs&rdquo;</h3>
+            <p class="publication-venue">Association for the Advancement of Artificial Intelligence (<span class="pub-acronym">AAAI</span>), 2026</p>
+          </li>
+
+          <li class="publication-item">
+            <div class="pub-meta">
+            <span class="pub-badge pub-badge-venue">MICCAI</span>
+            <a class="pub-proceedings" href="https://doi.org/10.1007/978-3-032-04927-8_44" target="_blank" rel="noopener">Proceedings &nearr;</a>
+          </div>
+            <p class="publication-authors">Yasmeena Akhter, Rishabh Ranjan, <strong>Bikash Dutta</strong>, Richa Singh, Mayank Vatsa</p>
+            <h3 class="publication-title">&ldquo;Non-Invasive TB Detection using Acoustic and Semantic Features from Cough Sounds&rdquo;</h3>
+            <p class="publication-venue">Medical Image Computing and Computer Assisted Intervention (<span class="pub-acronym">MICCAI</span>), 2025</p>
+          </li>
+
+          <li class="publication-item">
+            <div class="pub-meta">
+            <span class="pub-badge pub-badge-venue">Interspeech</span>
+            <span class="pub-badge pub-badge-oral">Oral</span>
+            <a class="pub-proceedings" href="https://doi.org/10.21437/Interspeech.2025-2701" target="_blank" rel="noopener">Proceedings &nearr;</a>
+          </div>
+            <p class="publication-authors"><strong>Bikash Dutta*</strong>, Rishabh Ranjan*, Shyam Sathvik, Mayank Vatsa, Richa Singh</p>
+            <h3 class="publication-title">&ldquo;Can Quantized Audio Language Models Perform Zero-Shot Spoofing Detection?&rdquo;</h3>
+            <p class="publication-venue">26th Edition of the Interspeech Conference (<span class="pub-acronym">Interspeech</span>), 2025</p>
+          </li>
+
+          <li class="publication-item">
+            <div class="pub-meta">
+            <span class="pub-badge pub-badge-venue">ICASSP</span>
+            <a class="pub-proceedings" href="https://doi.org/10.1109/ICASSP49660.2025.10889964" target="_blank" rel="noopener">Proceedings &nearr;</a>
+          </div>
+            <p class="publication-authors"><strong>Bikash Dutta*</strong>, Rishabh Ranjan*, Akshat Jain, Mayank Vatsa, Richa Singh</p>
+            <h3 class="publication-title">&ldquo;Can RAG-Driven Enhancements Amplify Audio LLMs for Low-Resource Languages?&rdquo;</h3>
+            <p class="publication-venue">IEEE International Conference on Acoustics, Speech, and Signal Processing (<span class="pub-acronym">ICASSP</span>), 2025</p>
+          </li>
+
+          <li class="publication-item">
+            <div class="pub-meta">
+            <span class="pub-badge pub-badge-venue">IJCB</span>
+            <span class="pub-badge pub-badge-oral">Oral</span>
+            <a class="pub-proceedings" href="https://doi.org/10.1109/IJCB62174.2024.10744454" target="_blank" rel="noopener">Proceedings &nearr;</a>
+          </div>
+            <p class="publication-authors">Rishabh Ranjan*, <strong>Bikash Dutta*</strong>, Mayank Vatsa, Richa Singh</p>
+            <h3 class="publication-title">&ldquo;Faking Fluent: Unveiling the Achilles&rsquo; Heel of Multilingual Deepfake Detection&rdquo;</h3>
+            <p class="publication-venue">IEEE International Joint Conference on Biometrics (<span class="pub-acronym">IJCB</span>), 2024</p>
+          </li>
+
+          <li class="publication-item">
+            <div class="pub-meta">
+            <span class="pub-badge pub-badge-venue">AAAI</span>
+            <a class="pub-proceedings" href="https://doi.org/10.1609/aaai.v38i20.30189" target="_blank" rel="noopener">Proceedings &nearr;</a>
+          </div>
+            <p class="publication-authors">Kshitiz, Sonu Shreshtha, <strong>Bikash Dutta</strong>, Muskan Dosi, Mayank Vatsa, Richa Singh, Saket Anand, Sudeep Sarkar, Sevaram Mali Parihar</p>
+            <h3 class="publication-title">&ldquo;BirdCollect: A Comprehensive Benchmark for Analyzing Dense Bird Flock Attributes&rdquo;</h3>
+            <p class="publication-venue">Association for the Advancement of Artificial Intelligence (<span class="pub-acronym">AAAI</span>), 2024</p>
+          </li>
+
+          <li class="publication-item">
+            <div class="pub-meta">
+            <span class="pub-badge pub-badge-venue">ICCE-2020</span>
+            <a class="pub-proceedings" href="https://doi.org/10.1201/9781003193838-50" target="_blank" rel="noopener">Proceedings &nearr;</a>
+          </div>
+            <p class="publication-authors">Kuldeep Singh, Pushpa Singh, Gayatri Arora, Anuj Kumar, <strong>Bikash Dutta</strong></p>
+            <h3 class="publication-title">&ldquo;The IoT based digital postal services&rdquo;</h3>
+            <p class="publication-venue">International Conference on Recent Trends in Communication and Electronics (<span class="pub-acronym">ICCE-2020</span>)</p>
+          </li>
+
+        </ul>
 
       </article>
 
@@ -461,7 +823,7 @@
               <div class="select-value" data-selecct-value>Select category</div>
 
               <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
+                <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
               </div>
 
             </button>
@@ -495,7 +857,7 @@
 
                 <figure class="project-img">
                   <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
+                    <ion-icon name="eye-outline" aria-hidden="true"></ion-icon>
                   </div>
 
                   <img src="./assets/images/project-1.jpg" alt="finance" loading="lazy">
@@ -513,7 +875,7 @@
 
                 <figure class="project-img">
                   <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
+                    <ion-icon name="eye-outline" aria-hidden="true"></ion-icon>
                   </div>
 
                   <img src="./assets/images/project-2.png" alt="orizon" loading="lazy">
@@ -531,7 +893,7 @@
 
                 <figure class="project-img">
                   <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
+                    <ion-icon name="eye-outline" aria-hidden="true"></ion-icon>
                   </div>
 
                   <img src="./assets/images/project-3.jpg" alt="fundo" loading="lazy">
@@ -549,7 +911,7 @@
 
                 <figure class="project-img">
                   <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
+                    <ion-icon name="eye-outline" aria-hidden="true"></ion-icon>
                   </div>
 
                   <img src="./assets/images/project-4.png" alt="brawlhalla" loading="lazy">
@@ -567,7 +929,7 @@
 
                 <figure class="project-img">
                   <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
+                    <ion-icon name="eye-outline" aria-hidden="true"></ion-icon>
                   </div>
 
                   <img src="./assets/images/project-5.png" alt="dsm." loading="lazy">
@@ -585,7 +947,7 @@
 
                 <figure class="project-img">
                   <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
+                    <ion-icon name="eye-outline" aria-hidden="true"></ion-icon>
                   </div>
 
                   <img src="./assets/images/project-6.png" alt="metaspark" loading="lazy">
@@ -603,7 +965,7 @@
 
                 <figure class="project-img">
                   <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
+                    <ion-icon name="eye-outline" aria-hidden="true"></ion-icon>
                   </div>
 
                   <img src="./assets/images/project-7.png" alt="summary" loading="lazy">
@@ -621,7 +983,7 @@
 
                 <figure class="project-img">
                   <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
+                    <ion-icon name="eye-outline" aria-hidden="true"></ion-icon>
                   </div>
 
                   <img src="./assets/images/project-8.jpg" alt="task manager" loading="lazy">
@@ -639,7 +1001,7 @@
 
                 <figure class="project-img">
                   <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
+                    <ion-icon name="eye-outline" aria-hidden="true"></ion-icon>
                   </div>
 
                   <img src="./assets/images/project-9.png" alt="arrival" loading="lazy">
@@ -668,17 +1030,40 @@
 
 
 
+  <!--
+    - #FOOTER
+  -->
+
+  <footer class="site-footer">
+
+    <p class="footer-copy">&copy; 2026 Bikash Dutta &middot; Last updated December 2026</p>
+
+    <ul class="footer-links">
+      <li><button class="footer-link" data-nav-tab>About</button></li>
+      <li><button class="footer-link" data-nav-tab>Resume</button></li>
+      <li><button class="footer-link" data-nav-tab>Publications</button></li>
+      <li><a class="footer-link" href="https://scholar.google.com/citations?user=nrWeynMAAAAJ&hl=en" target="_blank" rel="noopener">Scholar</a></li>
+      <li><a class="footer-link" href="https://github.com/d22cs051" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a class="footer-link" href="mailto:d22cs051@iitj.ac.in">Email</a></li>
+    </ul>
+
+  </footer>
+
+
+
+
+
 
   <!--
     - custom js link
   -->
-  <script src="./assets/js/script.js"></script>
+  <script type="module" src="./assets/js/script.js"></script>
 
   <!--
     - ionicon link
   -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 
 </body>
 
